@@ -1,40 +1,42 @@
 function Services() {
   const services = [
     {
-      icon: '🌲',
+      image: 'https://images.unsplash.com/photo-1617143520628-86934f404d06?w=600&q=80',
       title: 'Tree Removal',
       description: 'Safe and efficient removal of trees of any size. We handle everything from small yard trees to large hazardous trees, leaving your property clean and clear.'
     },
     {
-      icon: '✂️',
+      image: 'https://images.unsplash.com/photo-1754322449185-31f56117ed87?w=600&q=80',
       title: 'Tree Trimming & Pruning',
       description: 'Keep your trees healthy and looking their best. Our trimming and pruning services improve tree structure, promote growth, and eliminate dangerous overhanging branches.'
     },
     {
-      icon: '🪵',
+      image: 'https://images.unsplash.com/photo-1701198024529-b335a16a0f08?w=600&q=80',
       title: 'Stump Grinding',
       description: 'Remove unsightly stumps from your property quickly and cleanly. We grind stumps below ground level so you can reclaim your yard space.'
     },
     {
-      icon: '⛈️',
+      image: 'https://images.unsplash.com/photo-1617615181070-ab4788da6d03?w=600&q=80',
+      title: 'Walnut Tree Logging',
+      description: 'Have walnut trees on your property? We offer logging services where we split the profits with you, or pay a flat rate to harvest the timber. Turn your trees into income.'
+    },
+  
+    {
+      image: 'https://images.unsplash.com/photo-1645466996104-22f4b160331b?w=600&q=80',
       title: 'Storm Damage Cleanup',
       description: 'Fast response when you need it most. We safely remove fallen trees and storm-damaged limbs to protect your home and restore your property after severe weather.'
     },
     {
-      icon: '🏞️',
+      image: 'https://images.unsplash.com/photo-1763515188645-a09e188ad47c?w=600&q=80',
       title: 'Lot Clearing',
       description: 'Preparing land for construction, farming, or general cleanup? We clear lots of any size, removing trees, brush, and debris efficiently and professionally.'
     },
+    
     {
-      icon: '🌰',
-      title: 'Walnut Tree Logging',
-      description: 'Have walnut trees on your property? We offer logging services where we split the profits with you, or pay a flat rate to harvest the timber. Turn your trees into income.'
-    },
-    {
-      icon: '💲',
+      image: 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=600&q=80',
       title: 'Free Estimates',
-      description: 'Not sure what you need or what it will cost? We offer free estimates on all services. Contact us today and we\'ll come out to assess your property at no charge.'
-    }
+      description: 'Not sure what you need or what it will cost? We offer free estimates on all services. Contact us today and we will come out to assess your property at no charge.'
+    },
   ];
 
   return (
@@ -47,9 +49,15 @@ function Services() {
       <div className="services-grid">
         {services.map((service, index) => (
           <div className="service-card" key={index}>
-            <div className="service-icon">{service.icon}</div>
-            <h2>{service.title}</h2>
-            <p>{service.description}</p>
+            <img
+              src={service.image}
+              alt={service.title}
+              className="service-card-img"
+            />
+            <div className="service-card-body">
+              <h2>{service.title}</h2>
+              <p>{service.description}</p>
+            </div>
           </div>
         ))}
       </div>
