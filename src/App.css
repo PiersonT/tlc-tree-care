@@ -257,12 +257,23 @@ background-image: url('../public/images/hero.jpeg');
 }
 
 .services-hero {
-  background-color: var(--forest);
+  background: linear-gradient(135deg, #1C2B1C 0%, #2E5E2E 50%, #1a3d1a 100%);
   color: var(--white);
   text-align: center;
   padding: 100px 60px 140px;
   clip-path: polygon(0 0, 100% 0, 100% 88%, 0 100%);
   margin-bottom: -40px;
+  position: relative;
+  overflow: hidden;
+}
+
+.services-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at top right, rgba(232,160,32,0.15) 0%, transparent 60%),
+              radial-gradient(ellipse at bottom left, rgba(255,255,255,0.05) 0%, transparent 50%);
+  pointer-events: none;
 }
 
 .services-hero h1 {
@@ -371,12 +382,23 @@ background-image: url('../public/images/hero.jpeg');
 }
 
 .gallery-hero {
-  background-color: var(--forest);
+  background: linear-gradient(135deg, #1C2B1C 0%, #2E5E2E 50%, #1a3d1a 100%);
   color: var(--white);
   text-align: center;
   padding: 100px 60px 140px;
   clip-path: polygon(0 0, 100% 0, 100% 88%, 0 100%);
   margin-bottom: -40px;
+  position: relative;
+  overflow: hidden;
+}
+
+.gallery-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at top right, rgba(232,160,32,0.15) 0%, transparent 60%),
+              radial-gradient(ellipse at bottom left, rgba(255,255,255,0.05) 0%, transparent 50%);
+  pointer-events: none;
 }
 
 .gallery-hero h1 {
@@ -492,12 +514,23 @@ background-image: url('../public/images/hero.jpeg');
 }
 
 .booking-hero {
-  background-color: var(--forest);
+  background: linear-gradient(135deg, #1C2B1C 0%, #2E5E2E 50%, #1a3d1a 100%);
   color: var(--white);
   text-align: center;
   padding: 100px 60px 140px;
   clip-path: polygon(0 0, 100% 0, 100% 88%, 0 100%);
   margin-bottom: -40px;
+  position: relative;
+  overflow: hidden;
+}
+
+.booking-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at top right, rgba(232,160,32,0.15) 0%, transparent 60%),
+              radial-gradient(ellipse at bottom left, rgba(255,255,255,0.05) 0%, transparent 50%);
+  pointer-events: none;
 }
 
 .booking-hero h1 {
@@ -705,14 +738,24 @@ background-image: url('../public/images/hero.jpeg');
 }
 
 .contact-hero {
-  background-color: var(--forest);
+  background: linear-gradient(135deg, #1C2B1C 0%, #2E5E2E 50%, #1a3d1a 100%);
   color: var(--white);
   text-align: center;
   padding: 100px 60px 140px;
   clip-path: polygon(0 0, 100% 0, 100% 88%, 0 100%);
   margin-bottom: -40px;
+  position: relative;
+  overflow: hidden;
 }
 
+.contact-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at top right, rgba(232,160,32,0.15) 0%, transparent 60%),
+              radial-gradient(ellipse at bottom left, rgba(255,255,255,0.05) 0%, transparent 50%);
+  pointer-events: none;
+}
 .contact-hero h1 {
   font-family: 'Playfair Display', serif;
   font-size: 48px;
