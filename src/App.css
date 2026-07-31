@@ -831,3 +831,220 @@ background-image: url('../public/images/hero.jpeg');
   justify-content: center;
   gap: 20px;
 }
+/* ─── MOBILE RESPONSIVE ─── */
+@media (max-width: 768px) {
+
+  /* Navbar */
+  nav {
+    padding: 0 20px;
+    height: auto;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 16px 20px;
+    gap: 12px;
+  }
+
+  nav ul {
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  nav ul li {
+    font-size: 13px;
+  }
+
+  /* Hero */
+  .hero {
+    height: 85vh;
+    clip-path: polygon(0 0, 100% 0, 100% 96%, 0 100%);
+  }
+
+  .hero-overlay {
+    padding: 30px 24px;
+  }
+
+  .hero-overlay h1 {
+    font-size: 34px;
+    margin-bottom: 16px;
+  }
+
+  .hero-overlay p {
+    font-size: 16px;
+    margin-bottom: 30px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    gap: 14px;
+    width: 100%;
+  }
+
+  .hero button,
+  .hero-call-button {
+    width: 100%;
+    text-align: center;
+    padding: 14px 20px;
+  }
+
+  /* Why Choose Us */
+  .why-us {
+    padding: 80px 24px 60px;
+  }
+
+  .why-us h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+  }
+
+  .why-us-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  .why-card {
+    padding: 24px 16px;
+  }
+
+  /* CTA */
+  .cta {
+    padding: 80px 24px 60px;
+    clip-path: polygon(0 4%, 100% 0, 100% 100%, 0 100%);
+  }
+
+  .cta h2 {
+    font-size: 28px;
+  }
+
+  .cta p {
+    font-size: 16px;
+  }
+
+  .cta button {
+    width: 100%;
+    padding: 14px 20px;
+  }
+
+  /* Services Page */
+  .services-hero,
+  .gallery-hero,
+  .booking-hero,
+  .contact-hero {
+    padding: 80px 24px 120px;
+    clip-path: polygon(0 0, 100% 0, 100% 92%, 0 100%);
+  }
+
+  .services-hero h1,
+  .gallery-hero h1,
+  .booking-hero h1,
+  .contact-hero h1 {
+    font-size: 34px;
+  }
+
+  .services-hero p,
+  .gallery-hero p,
+  .booking-hero p,
+  .contact-hero p {
+    font-size: 16px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+    padding: 60px 24px;
+    gap: 20px;
+  }
+
+  .services-cta {
+    padding: 80px 24px 60px;
+    clip-path: polygon(0 4%, 100% 0, 100% 100%, 0 100%);
+  }
+
+  .services-cta h2 {
+    font-size: 28px;
+  }
+
+  .call-button {
+    width: 100%;
+    text-align: center;
+    padding: 14px 20px;
+  }
+
+  /* Gallery Page */
+  .photo-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .gallery-section {
+    padding: 60px 24px;
+  }
+
+  .gallery-section-dark {
+    padding: 60px 24px;
+  }
+
+  .gallery-section-title {
+    font-size: 28px;
+    margin-bottom: 28px;
+  }
+
+  .gallery-cta {
+    padding: 80px 24px 60px;
+    clip-path: polygon(0 4%, 100% 0, 100% 100%, 0 100%);
+  }
+
+  .gallery-cta h2 {
+    font-size: 28px;
+  }
+
+  /* Booking Page */
+  .booking-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding: 60px 24px;
+    margin: 0 auto;
+  }
+
+  .booking-form-container {
+    padding: 32px 24px;
+  }
+
+  /* Contact Page */
+  .contact-container {
+    grid-template-columns: 1fr;
+    padding: 60px 24px;
+    margin: 0 auto;
+    gap: 20px;
+  }
+
+  .contact-cta {
+    padding: 80px 24px 60px;
+    clip-path: polygon(0 4%, 100% 0, 100% 100%, 0 100%);
+  }
+
+  .contact-cta h2 {
+    font-size: 28px;
+  }
+
+  .contact-cta p {
+    font-size: 16px;
+  }
+}
+
+/* Extra small screens */
+@media (max-width: 480px) {
+  .why-us-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-overlay h1 {
+    font-size: 28px;
+  }
+
+  nav ul {
+    gap: 12px;
+  }
+
+  nav ul li {
+    font-size: 12px;
+  }
+}
